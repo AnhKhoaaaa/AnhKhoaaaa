@@ -13,10 +13,11 @@
       <stop offset="50%" stop-color="#08090c" stop-opacity="0" />
       <stop offset="100%" stop-color="#08090c" stop-opacity="0.72" />
     </linearGradient>
-    <linearGradient id="amber-hairline" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.85" />
-      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    <linearGradient id="neon-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5e3a" />
+      <stop offset="35%" stop-color="#ffb84d" />
+      <stop offset="70%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
     </linearGradient>
     <style>
       .eyebrow {
@@ -40,12 +41,13 @@
         fill: #d1d5db;
         letter-spacing: 0.1px;
       }
-      @keyframes hairline-breath {
-        0%, 100% { opacity: 0.25; }
-        50% { opacity: 0.65; }
+      @keyframes shimmer-bar {
+        0% { opacity: 0.65; transform: translateX(-180px); }
+        50% { opacity: 1; }
+        100% { opacity: 0.65; transform: translateX(180px); }
       }
-      .hairline {
-        animation: hairline-breath 6s ease-in-out infinite;
+      .bar-shimmer {
+        animation: shimmer-bar 5.5s ease-in-out infinite alternate;
       }
     </style>
   </defs>
@@ -66,8 +68,9 @@
     <text x="44" y="212" class="title">L&#234; C&#244;ng Anh Khoa</text>
     <text x="44" y="242" class="subtitle">AI Research &amp; Systems Engineering</text>
 
-    <!-- Restrained Bottom Hairline -->
-    <rect x="0" y="289" width="1024" height="1" fill="url(#amber-hairline)" class="hairline" />
+    <!-- Animated Sliding Neon Bottom Bar -->
+    <rect x="0" y="285" width="1024" height="5" fill="url(#neon-bar)" fill-opacity="0.55" />
+    <rect x="180" y="284" width="664" height="6" fill="url(#neon-bar)" class="bar-shimmer" />
   </g>
 
   <!-- Subtle Outer Frame -->

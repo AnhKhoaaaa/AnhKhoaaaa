@@ -24,7 +24,7 @@
 
 I'm a third-year **Computer Science** student specializing in **Artificial Intelligence** at **VNUHCM – University of Science (HCMUS)**. I enjoy picking up new ideas, tinkering on my own, and digging into the first principles behind how things actually work.
 
-Below is a collection of projects I've built across contests, challenges, and hackathons—each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
+Below is a collection of projects I've built across contests, challenges, and hackathons, each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
 
 ---
 
