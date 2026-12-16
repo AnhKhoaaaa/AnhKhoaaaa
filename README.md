@@ -4,7 +4,7 @@
   <br /><br />
 
   <a href="https://github.com/AnhKhoaaaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=B.Sc.+IT+%40+VNUHCM+-+University+of+Science+(GPA+9.0%2F10);Multimodal+Information+Retrieval+%26+AI%2FML+Systems;End-to-End+AI+Apps%2C+Optimization+%26+Full-Stack+Engineering" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=F59E0B&center=true&vCenter=true&width=760&lines=B.Sc.+IT+%40+VNUHCM+-+University+of+Science+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+AI+Systems" alt="Typing SVG" />
   </a>
 
   <br />
@@ -23,8 +23,10 @@
 ### About Me
 
 - **Education:** B.Sc. in Information Technology at **VNUHCM - University of Science (HCMUS)** (2024–2028) · **GPA: 9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
-- **Research Interests:** Multimodal Information Retrieval, AI/ML Systems, and Data-Centric AI
-- **Recent Research:** Benchmarked an end-to-end **Video Event Retrieval** pipeline for *AI Challenge HCM 2026* (`TransNetV2`, `SigLIP`, `FAISS`), compressing 3.3M frames to 25.8K keyframes (`-99.2%`) at `5.6x` realtime on Tesla T4 and maintaining `15–19 ms` retrieval latency
+- **Research Interests & Focus:**
+  - **Counterfactual Explanations in XAI** — interpretable, actionable counterfactual methods for explaining model decisions
+  - **Multi-Expert Collaboration in Vietnamese Traditional Medicine QA** — domain-grounded multi-expert reasoning and question answering for Vietnamese traditional medicine
+  - **Neural Combinatorial Optimization** — learning-based and neural-guided approaches for combinatorial optimization problems
 - **Honors & Leadership:** 2nd Prize *Mastering IT 2026* (HCMUTE), 2nd Prize *Toetheline English Competition 2026* (HCMUS), Organizing Committee of *Thach Thuc Academic Competition* (800+ participants)
 
 ---
