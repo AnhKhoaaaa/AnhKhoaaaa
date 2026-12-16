@@ -78,12 +78,12 @@
     <g transform="translate(24, 54)">
       <rect width="206" height="52" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">CONTRIBUTIONS (12M)</text>
-      <text x="14" y="42" class="kpi-val">1,091</text>
+      <text x="14" y="42" class="kpi-val">1,092</text>
     </g>
     <g transform="translate(242, 54)">
       <rect width="206" height="52" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">COMMITS</text>
-      <text x="14" y="42" class="kpi-val">950</text>
+      <text x="14" y="42" class="kpi-val">951</text>
     </g>
     <g transform="translate(460, 54)">
       <rect width="206" height="52" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
@@ -115,14 +115,14 @@
       <rect x="324" y="182" width="15" height="20" rx="2" fill="#92400e" class="bar-v" style="animation-delay: 0.48s" />
       <rect x="348" y="194" width="15" height="8" rx="2" fill="#451a03" class="bar-v" style="animation-delay: 0.52s" />
       <rect x="372" y="198" width="15" height="4" rx="2" fill="#451a03" class="bar-v" style="animation-delay: 0.56s" />
-      <rect x="396" y="170" width="15" height="32" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.60s" />
+      <rect x="396" y="169" width="15" height="33" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.60s" />
 
   <rect x="468" y="116" width="428" height="98" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
   <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
       <text x="482" y="146" class="lang-name">Python</text>
       <rect x="590" y="138" width="240" height="7" rx="3.5" fill="#21262d" />
       <rect x="590" y="138" width="116" height="7" rx="3.5" fill="#f59e0b" class="bar-h" style="animation-delay: 0.00s" />
-      <text x="882" y="146" text-anchor="end" class="lang-pct">48.2%</text>
+      <text x="882" y="146" text-anchor="end" class="lang-pct">48.3%</text>
       <text x="482" y="160" class="lang-name">Dart</text>
       <rect x="590" y="152" width="240" height="7" rx="3.5" fill="#21262d" />
       <rect x="590" y="152" width="43" height="7" rx="3.5" fill="#d97706" class="bar-h" style="animation-delay: 0.08s" />
