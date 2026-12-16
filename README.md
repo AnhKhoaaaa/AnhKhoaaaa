@@ -4,7 +4,7 @@
   <br /><br />
 
   <a href="https://github.com/AnhKhoaaaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=760&lines=B.Sc.+IT+%40+VNUHCM+-+University+of+Science+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+Agentic+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=780&lines=Computer+Science+(AI)+%40+VNUHCM-US+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+Agentic+Systems" alt="Typing SVG" />
   </a>
 
   <br />
@@ -15,14 +15,22 @@
   <a href="mailto:anhkhoa2872006@gmail.com">
     <img src="https://img.shields.io/badge/Email-anhkhoa2872006%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/VNUHCM--US-B.Sc.+IT+(2024--2028)-161B22?style=for-the-badge" alt="VNUHCM-US" />
+  <img src="https://img.shields.io/badge/VNUHCM--US-CS+(AI+Track)-161B22?style=for-the-badge" alt="VNUHCM-US" />
 </div>
 
 ---
 
-### About & Research Focus
+### Hi, it's Anh Khoa.
 
-- **Education:** B.Sc. in Information Technology, **VNUHCM - University of Science (HCMUS)** (2024–2028) · **GPA: 9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
+I'm a third-year **Computer Science** student specializing in **Artificial Intelligence** at **VNUHCM – University of Science (HCMUS)**. I enjoy picking up new ideas, tinkering on my own, and digging into the first principles behind how things actually work.
+
+Below is a collection of projects I've built across contests, challenges, and hackathons—each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
+
+---
+
+### Research Focus & Highlights
+
+- **Academic Standing:** GPA **9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
 - **Research Directions:**
   - **Counterfactual Explanations in XAI** — interpretable, actionable counterfactual methods for explaining model decisions
   - **Multi-Expert Collaboration in Vietnamese Traditional Medicine QA** — domain-grounded multi-expert reasoning and question answering
