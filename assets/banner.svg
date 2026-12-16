@@ -4,9 +4,9 @@
       <rect x="0" y="0" width="1024" height="290" rx="10" ry="10" />
     </clipPath>
     <linearGradient id="scrim-left" x1="0%" y1="50%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#08090c" stop-opacity="0.94" />
-      <stop offset="38%" stop-color="#08090c" stop-opacity="0.78" />
-      <stop offset="72%" stop-color="#08090c" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#08090c" stop-opacity="0.95" />
+      <stop offset="44%" stop-color="#08090c" stop-opacity="0.80" />
+      <stop offset="76%" stop-color="#08090c" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#08090c" stop-opacity="0.06" />
     </linearGradient>
     <linearGradient id="scrim-bottom" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -20,6 +20,27 @@
       <stop offset="70%" stop-color="#f59e0b" />
       <stop offset="100%" stop-color="#78350f" />
     </linearGradient>
+
+    <!-- Dot-matrix fill patterns (GitSkins-inspired) -->
+    <pattern id="name-dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#e2e8f0" fill-opacity="0.82" />
+    </pattern>
+    <pattern id="name-dots-bright" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#fde68a" fill-opacity="0.98" />
+    </pattern>
+
+    <!-- Sweeping shimmer mask for running dot-matrix name highlight -->
+    <linearGradient id="sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="35%" stop-color="#000000" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#000000" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="sweep-mask">
+      <rect x="-420" y="140" width="900" height="90" fill="url(#sweep-grad)" class="sweep-rect" />
+    </mask>
+
     <style>
       .eyebrow {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -28,12 +49,25 @@
         fill: #cbd5e1;
         letter-spacing: 1.4px;
       }
-      .title {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        font-size: 40px;
-        font-weight: 700;
-        fill: #ffffff;
-        letter-spacing: -0.8px;
+      .name-dots-base {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 900;
+        fill: url(#name-dots);
+        stroke: #f8fafc;
+        stroke-width: 0.95;
+        stroke-opacity: 0.88;
+        letter-spacing: 0.4px;
+      }
+      .name-dots-glow {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 900;
+        fill: url(#name-dots-bright);
+        stroke: #fde68a;
+        stroke-width: 1.15;
+        stroke-opacity: 0.95;
+        letter-spacing: 0.4px;
       }
       .subtitle {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -47,8 +81,15 @@
         50% { opacity: 0.95; }
         100% { opacity: 0.55; transform: translateX(180px); }
       }
+      @keyframes dot-sweep {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(680px); }
+      }
       .bar-shimmer {
         animation: shimmer-bar 6s ease-in-out infinite alternate;
+      }
+      .sweep-rect {
+        animation: dot-sweep 4.2s ease-in-out infinite;
       }
     </style>
   </defs>
@@ -62,11 +103,15 @@
     <rect x="0" y="0" width="1024" height="290" fill="url(#scrim-bottom)" />
 
     <!-- Minimal Architectural Eyebrow -->
-    <rect x="44" y="160" width="20" height="2" rx="1" fill="#f59e0b" />
-    <text x="74" y="164" class="eyebrow">VNUHCM-US  &#183;  HO CHI MINH CITY</text>
+    <rect x="44" y="152" width="20" height="2" rx="1" fill="#f59e0b" />
+    <text x="74" y="156" class="eyebrow">VNUHCM-US  &#183;  HO CHI MINH CITY</text>
 
-    <!-- Main 2-Line Lockup -->
-    <text x="44" y="212" class="title">L&#234; C&#244;ng Anh Khoa</text>
+    <!-- Dot-Matrix Outlined Name + Running Shimmer Sweep -->
+    <text x="44" y="210" class="name-dots-base">L&#234; C&#244;ng Anh Khoa</text>
+    <g mask="url(#sweep-mask)">
+      <text x="44" y="210" class="name-dots-glow">L&#234; C&#244;ng Anh Khoa</text>
+    </g>
+
     <text x="44" y="242" class="subtitle">AI Research &amp; Systems Engineering</text>
 
     <!-- Warm Tungsten/Amber Animated Bottom Bar -->

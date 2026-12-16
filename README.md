@@ -1,13 +1,24 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Lê Công Anh Khoa — GitHub Profile Banner" width="100%" />
 
+  <br /><br />
+
+  <a href="https://github.com/AnhKhoaaaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=780&lines=Computer+Science+(AI)+%40+VNUHCM-US+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+Agentic+Systems" alt="Typing SVG" />
+  </a>
+
   <br />
 
-  <sub>
-    Computer Science (AI) · VNUHCM–US · GPA 9.0/10 &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/anhkhoaaaa">LinkedIn ↗</a> &nbsp;·&nbsp;
-    <a href="mailto:anhkhoa2872006@gmail.com">Email ↗</a>
-  </sub>
+  <a href="https://www.linkedin.com/in/anhkhoaaaa">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-anhkhoaaaa-161B22?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" />
+  </a>
+  <a href="mailto:anhkhoa2872006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-anhkhoa2872006%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
+  </a>
+  <a href="https://github.com/AnhKhoaaaa">
+    <img src="https://img.shields.io/badge/GitHub-AnhKhoaaaa-161B22?style=for-the-badge&logo=github&logoColor=F59E0B" alt="GitHub" />
+  </a>
+  <img src="https://custom-icon-badges.demolab.com/badge/VNUHCM--US-CS%20(AI%20Track)-161B22?style=for-the-badge&logo=mortar-board&logoColor=F59E0B" alt="VNUHCM-US" />
 </div>
 
 ---
