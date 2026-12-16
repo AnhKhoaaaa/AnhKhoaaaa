@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: metrics-update
+  cancel-in-progress: false
+
 jobs:
   metrics:
     runs-on: ubuntu-latest
@@ -37,4 +41,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/metrics-dark.svg assets/metrics-light.svg
-          git diff --cached --quiet || (git commit -m "chore: update GitHub telemetry SVGs" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub telemetry SVGs"
+            git pull --rebase origin main
+            git push
+          fi
