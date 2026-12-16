@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="100%" role="img" aria-label="GitHub Telemetry">
+  <defs>
+    <style>
+      .header-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #1f2328;
+        letter-spacing: 1.4px;
+      }
+      .updated {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #57606a;
+      }
+      .kpi-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 9.5px;
+        font-weight: 600;
+        fill: #57606a;
+        letter-spacing: 0.8px;
+      }
+      .kpi-val {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #1f2328;
+      }
+      .sub-head {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 600;
+        fill: #57606a;
+        letter-spacing: 0.9px;
+      }
+      .lang-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        fill: #1f2328;
+      }
+      .lang-pct {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        fill: #57606a;
+      }
+      @keyframes grow-y {
+        from { transform: scaleY(0.08); opacity: 0.2; }
+        to { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes grow-x {
+        from { transform: scaleX(0.05); opacity: 0.2; }
+        to { transform: scaleX(1); opacity: 1; }
+      }
+      .bar-v {
+        transform-box: fill-box;
+        transform-origin: bottom;
+        animation: grow-y 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .bar-h {
+        transform-box: fill-box;
+        transform-origin: left;
+        animation: grow-x 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="229" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Header -->
+  <rect x="24" y="20" width="14" height="2" rx="1" fill="#d97706" />
+  <text x="46" y="25" class="header-label">GITHUB TELEMETRY · @AnhKhoaaaa</text>
+  <text x="896" y="25" text-anchor="end" class="updated">SYNCED 2026-12-16</text>
+
+  <line x1="24" y1="40" x2="896" y2="40" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- KPI Strip -->
+    <g transform="translate(24, 54)">
+      <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="14" y="20" class="kpi-label">CONTRIBUTIONS (12M)</text>
+      <text x="14" y="42" class="kpi-val">1,091</text>
+    </g>
+    <g transform="translate(242, 54)">
+      <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="14" y="20" class="kpi-label">COMMITS</text>
+      <text x="14" y="42" class="kpi-val">950</text>
+    </g>
+    <g transform="translate(460, 54)">
+      <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="14" y="20" class="kpi-label">PULL REQUESTS</text>
+      <text x="14" y="42" class="kpi-val">55</text>
+    </g>
+    <g transform="translate(678, 54)">
+      <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="14" y="20" class="kpi-label">ORIGINAL REPOS</text>
+      <text x="14" y="42" class="kpi-val">14</text>
+    </g>
+
+  <!-- Lower Panels -->
+  <rect x="24" y="116" width="428" height="98" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+  <text x="36" y="133" class="sub-head">16-WEEK ACTIVITY CADENCE</text>
+  <text x="438" y="133" text-anchor="end" class="updated">PEAK 124/WK</text>
+      <rect x="36" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.00s" />
+      <rect x="60" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.04s" />
+      <rect x="84" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.08s" />
+      <rect x="108" y="198" width="15" height="4" rx="2" fill="#fde68a" class="bar-v" style="animation-delay: 0.12s" />
+      <rect x="132" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.16s" />
+      <rect x="156" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.20s" />
+      <rect x="180" y="199" width="15" height="3" rx="2" fill="#eaeef2" class="bar-v" style="animation-delay: 0.24s" />
+      <rect x="204" y="181" width="15" height="21" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.28s" />
+      <rect x="228" y="150" width="15" height="52" rx="2" fill="#d97706" class="bar-v" style="animation-delay: 0.32s" />
+      <rect x="252" y="159" width="15" height="43" rx="2" fill="#d97706" class="bar-v" style="animation-delay: 0.36s" />
+      <rect x="276" y="181" width="15" height="21" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.40s" />
+      <rect x="300" y="183" width="15" height="19" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.44s" />
+      <rect x="324" y="182" width="15" height="20" rx="2" fill="#f59e0b" class="bar-v" style="animation-delay: 0.48s" />
+      <rect x="348" y="194" width="15" height="8" rx="2" fill="#fde68a" class="bar-v" style="animation-delay: 0.52s" />
+      <rect x="372" y="198" width="15" height="4" rx="2" fill="#fde68a" class="bar-v" style="animation-delay: 0.56s" />
+      <rect x="396" y="170" width="15" height="32" rx="2" fill="#d97706" class="bar-v" style="animation-delay: 0.60s" />
+
+  <rect x="468" y="116" width="428" height="98" rx="6" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+  <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
+      <text x="482" y="146" class="lang-name">Python</text>
+      <rect x="590" y="138" width="240" height="7" rx="3.5" fill="#eaeef2" />
+      <rect x="590" y="138" width="116" height="7" rx="3.5" fill="#d97706" class="bar-h" style="animation-delay: 0.00s" />
+      <text x="882" y="146" text-anchor="end" class="lang-pct">48.2%</text>
+      <text x="482" y="160" class="lang-name">Dart</text>
+      <rect x="590" y="152" width="240" height="7" rx="3.5" fill="#eaeef2" />
+      <rect x="590" y="152" width="43" height="7" rx="3.5" fill="#b45309" class="bar-h" style="animation-delay: 0.08s" />
+      <text x="882" y="160" text-anchor="end" class="lang-pct">17.8%</text>
+      <text x="482" y="174" class="lang-name">JavaScript</text>
+      <rect x="590" y="166" width="240" height="7" rx="3.5" fill="#eaeef2" />
+      <rect x="590" y="166" width="36" height="7" rx="3.5" fill="#94a3b8" class="bar-h" style="animation-delay: 0.16s" />
+      <text x="882" y="174" text-anchor="end" class="lang-pct">15.0%</text>
+      <text x="482" y="188" class="lang-name">HTML</text>
+      <rect x="590" y="180" width="240" height="7" rx="3.5" fill="#eaeef2" />
+      <rect x="590" y="180" width="11" height="7" rx="3.5" fill="#64748b" class="bar-h" style="animation-delay: 0.24s" />
+      <text x="882" y="188" text-anchor="end" class="lang-pct">4.4%</text>
+      <text x="482" y="202" class="lang-name">Rust</text>
+      <rect x="590" y="194" width="240" height="7" rx="3.5" fill="#eaeef2" />
+      <rect x="590" y="194" width="10" height="7" rx="3.5" fill="#475569" class="bar-h" style="animation-delay: 0.32s" />
+      <text x="882" y="202" text-anchor="end" class="lang-pct">4.1%</text>
+</svg>

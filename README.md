@@ -4,42 +4,118 @@
   <br /><br />
 
   <a href="https://github.com/AnhKhoaaaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=F59E0B&center=true&vCenter=true&width=760&lines=B.Sc.+IT+%40+VNUHCM+-+University+of+Science+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+AI+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=760&lines=B.Sc.+IT+%40+VNUHCM+-+University+of+Science+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+Agentic+Systems" alt="Typing SVG" />
   </a>
 
   <br />
 
   <a href="https://www.linkedin.com/in/anhkhoaaaa">
-    <img src="https://img.shields.io/badge/LinkedIn-anhkhoaaaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-anhkhoaaaa-161B22?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" />
   </a>
   <a href="mailto:anhkhoa2872006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anhkhoa2872006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-anhkhoa2872006%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/VNUHCM--US-Information%20Technology-0F172A?style=for-the-badge" alt="VNUHCM-US" />
+  <img src="https://img.shields.io/badge/VNUHCM--US-B.Sc.+IT+(2024--2028)-161B22?style=for-the-badge" alt="VNUHCM-US" />
 </div>
 
 ---
 
-### About Me
+### About & Research Focus
 
-- **Education:** B.Sc. in Information Technology at **VNUHCM - University of Science (HCMUS)** (2024–2028) · **GPA: 9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
-- **Research Interests & Focus:**
+- **Education:** B.Sc. in Information Technology, **VNUHCM - University of Science (HCMUS)** (2024–2028) · **GPA: 9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
+- **Research Directions:**
   - **Counterfactual Explanations in XAI** — interpretable, actionable counterfactual methods for explaining model decisions
-  - **Multi-Expert Collaboration in Vietnamese Traditional Medicine QA** — domain-grounded multi-expert reasoning and question answering for Vietnamese traditional medicine
-  - **Neural Combinatorial Optimization** — learning-based and neural-guided approaches for combinatorial optimization problems
-- **Honors & Leadership:** 2nd Prize *Mastering IT 2026* (HCMUTE), 2nd Prize *Toetheline English Competition 2026* (HCMUS), Organizing Committee of *Thach Thuc Academic Competition* (800+ participants)
+  - **Multi-Expert Collaboration in Vietnamese Traditional Medicine QA** — domain-grounded multi-expert reasoning and question answering
+  - **Neural Combinatorial Optimization** — learning-based and neural-guided solvers for combinatorial optimization
+- **Honors & Leadership:** 2nd Prize *Mastering IT 2026* (HCMUTE) · 2nd Prize *Toetheline English Competition 2026* (HCMUS) · Organizing Committee, *Thach Thuc Academic Competition* (800+ participants)
+
+---
+
+### Currently Building
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+    <img alt="Currently Building" src="./assets/now-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
 ### Featured Projects
 
-| Project | Highlights & Stack | Live / Code |
-| :--- | :--- | :--- |
-| **[FieldMate](https://github.com/AnhKhoaaaa/FieldMate)** | **NASA Space Apps Challenge 2026** · Space-powered climate-adaptive cropping assistant synthesizing NASA Earthdata (`POWER`, `HLS`, `OPERA`, `SMAP`) with Gemini AI + 6 guardrails, Flutter Web/Android & Python pipeline (`66` test files). | [![Live Demo](https://img.shields.io/badge/Live-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://field-mate-71055.web.app/?lang=en) [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/AnhKhoaaaa/FieldMate) |
-| **[OptiPack](https://github.com/AnhKhoaaaa/OptiPack)** | End-to-end 3D e-commerce cartonization assistant combining **CV 3D Metrology** (`ArUco`, `solvePnP`), **OR-Tools CP-SAT** & Extreme-Point 3D packing solver, deterministic geometry validator, and **React + Three.js** 3D visualization. | [![Live Demo](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://opti-pack-ten.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/AnhKhoaaaa/OptiPack) |
-| **[IMOVE](https://github.com/AnhKhoaaaa/IMOVEV2)** | Multi-agent public transit trip planner for Singapore (`Planning`, `Adaptation`, `Memory`, `Chat` agents) with explicit rule-based vs. LLM split over **OneMap**, **LTA DataMall** & **OpenWeather**; FastAPI, React + Leaflet & Supabase (`48` test files). | [![Live Demo](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://imove-beta.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/AnhKhoaaaa/IMOVEV2) |
-| **[Piggy (MOMO_Piggy)](https://github.com/AnhKhoaaaa/MOMO_Piggy)** | **MoMo Tech Contest 2026** · Neuro-symbolic personal finance AI copilot with cashflow diagnostics, quantitative portfolio solver, numeric grounding validator, and double-entry ledger sandbox (`FastAPI`, `SQLAlchemy`, `PostgreSQL`, `Docker`). | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/AnhKhoaaaa/MOMO_Piggy) |
-| **[Griductive Solver](https://github.com/HoangLongNha/griductive-solver)** | Logic puzzle engine with CNF encoder, custom DPLL SAT solver, and React browser UI *(Core contributor: no-guess entailment & deduction agent with witness reuse and minimal supporting clues for hints)*. | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/HoangLongNha/griductive-solver) |
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://field-mate-71055.web.app/?lang=en">
+        <img src="./assets/previews/fieldmate.jpg" alt="FieldMate Live Preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong>FieldMate</strong> · <em>NASA Space Apps 2026</em>
+      <br />
+      Climate-adaptive cropping assistant fusing NASA Earthdata (<code>POWER</code>, <code>HLS</code>, <code>OPERA</code>, <code>SMAP</code>) with Gemini AI + 6 guardrails, Flutter Web/Android &amp; Python pipeline (66 test files).
+      <br /><br />
+      <a href="https://field-mate-71055.web.app/?lang=en"><img src="https://img.shields.io/badge/Live_Demo-Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="FieldMate Demo" /></a>
+      <a href="https://github.com/AnhKhoaaaa/FieldMate"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="FieldMate Repo" /></a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://opti-pack-ten.vercel.app">
+        <img src="./assets/previews/optipack.jpg" alt="OptiPack Live Preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong>OptiPack</strong> · <em>3D Cartonization</em>
+      <br />
+      End-to-end fulfillment packing combining CV 3D Metrology (<code>ArUco</code>, <code>solvePnP</code>), <strong>OR-Tools CP-SAT</strong> &amp; Extreme-Point solver, geometry validator, and React + Three.js 3D viewer.
+      <br /><br />
+      <a href="https://opti-pack-ten.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="OptiPack Demo" /></a>
+      <a href="https://github.com/AnhKhoaaaa/OptiPack"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="OptiPack Repo" /></a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://imove-beta.vercel.app">
+        <img src="./assets/previews/imove.jpg" alt="IMOVE Live Preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong>IMOVE</strong> · <em>Multi-Agent Transit</em>
+      <br />
+      Singapore public transit planner (<code>Planning</code>, <code>Adaptation</code>, <code>Memory</code>, <code>Chat</code> agents) over OneMap, LTA DataMall &amp; OpenWeather; FastAPI, React + Leaflet &amp; Supabase (48 test files).
+      <br /><br />
+      <a href="https://imove-beta.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="IMOVE Demo" /></a>
+      <a href="https://github.com/AnhKhoaaaa/IMOVEV2"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="IMOVE Repo" /></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Piggy (MOMO_Piggy)</strong> · <em>MoMo Tech Contest 2026</em>
+      <br />
+      Neuro-symbolic personal finance AI copilot with cashflow diagnostics, quantitative portfolio solver, numeric grounding validator, and double-entry ledger sandbox (<code>FastAPI</code>, <code>SQLAlchemy</code>, <code>PostgreSQL</code>, <code>Docker</code>).
+      <br /><br />
+      <a href="https://github.com/AnhKhoaaaa/MOMO_Piggy"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="Piggy Repo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Griductive Solver</strong> · <em>Logic &amp; SAT Engine</em>
+      <br />
+      Logic puzzle solver with CNF encoder, custom DPLL SAT solver, and React browser UI. <em>Core contributor:</em> no-guess entailment &amp; deduction agent with witness reuse and minimal supporting clues for hints.
+      <br /><br />
+      <a href="https://github.com/HoangLongNha/griductive-solver"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="Griductive Repo" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Telemetry
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+    <img alt="GitHub Telemetry" src="./assets/metrics-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
@@ -60,3 +136,11 @@
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/AnhKhoaaaa/AnhKhoaaaa/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
+
+---
+
+### Writing & Research Notes
+
+<!-- BLOG-POST-LIST:START -->
+- *Research notes & technical write-ups will sync automatically once [anhkhoaaaa.github.io](https://anhkhoaaaa.github.io) is live.*
+<!-- BLOG-POST-LIST:END -->

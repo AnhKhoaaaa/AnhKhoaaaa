@@ -1,0 +1,27 @@
+name: Sync Latest Blog & Research Notes
+
+on:
+  workflow_dispatch:
+  # Uncomment once https://anhkhoaaaa.github.io/rss.xml is live:
+  # schedule:
+  #   - cron: "0 1 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Pull latest posts from Portfolio RSS
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: ${{ vars.BLOG_FEED_URL || 'https://anhkhoaaaa.github.io/rss.xml' }}
+          max_post_count: 4
+          template: "- [$title]($url) — *$date*\n"
+          date_format: "yyyy-mm-dd"
+          commit_message: "chore: sync latest research notes from portfolio"

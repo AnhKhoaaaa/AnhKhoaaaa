@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" role="img" aria-label="Currently Building">
+  <defs>
+    <style>
+      .header-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #1f2328;
+        letter-spacing: 1.4px;
+      }
+      .quarter {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #d97706;
+        letter-spacing: 1px;
+      }
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 700;
+        fill: #d97706;
+        letter-spacing: 0.9px;
+      }
+      .item-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        fill: #1f2328;
+      }
+      .item-desc {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        fill: #57606a;
+      }
+      @keyframes cursor-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      @keyframes bar-breathe {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
+      }
+      .cursor {
+        animation: cursor-blink 1.2s infinite;
+      }
+      .pulse-bar {
+        animation: bar-breathe 4.2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="219" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Header -->
+  <rect x="24" y="20" width="14" height="2" rx="1" fill="#d97706" />
+  <text x="46" y="25" class="header-label">CURRENTLY BUILDING</text>
+  <rect x="190" y="15" width="7" height="12" rx="1" fill="#d97706" class="cursor" />
+  <rect x="832" y="13" width="64" height="18" rx="4" fill="#fef3c7" stroke="#d97706" stroke-opacity="0.35" stroke-width="1" />
+  <text x="864" y="25" text-anchor="middle" class="quarter">Q4 2026</text>
+
+  <line x1="24" y1="42" x2="896" y2="42" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- 2x2 Grid -->
+    <g transform="translate(24, 56)">
+      <rect width="428" height="66" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="16" y="21" class="tag">01 · MEC-QA</text>
+      <text x="16" y="39" class="item-title">MEC System for Vietnamese Traditional Medicine QA</text>
+      <text x="16" y="54" class="item-desc">Multi-expert collaboration & domain-grounded reasoning</text>
+      <rect x="16" y="62" width="396" height="2" rx="1" fill="#eaeef2" />
+      <rect x="16" y="62" width="308" height="2" rx="1" fill="#d97706" class="pulse-bar" style="animation-delay: 0s" />
+    </g>
+    <g transform="translate(468, 56)">
+      <rect width="428" height="66" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="16" y="21" class="tag">02 · XAI-CF</text>
+      <text x="16" y="39" class="item-title">Counterfactual Explanations in XAI</text>
+      <text x="16" y="54" class="item-desc">Actionable recourse experiments & faithfulness evaluation</text>
+      <rect x="16" y="62" width="396" height="2" rx="1" fill="#eaeef2" />
+      <rect x="16" y="62" width="261" height="2" rx="1" fill="#d97706" class="pulse-bar" style="animation-delay: 0.6s" />
+    </g>
+    <g transform="translate(24, 134)">
+      <rect width="428" height="66" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="16" y="21" class="tag">03 · HARNESS</text>
+      <text x="16" y="39" class="item-title">Agentic Harness Engineering</text>
+      <text x="16" y="54" class="item-desc">Tool-use loops, eval harnesses & deterministic guardrails</text>
+      <rect x="16" y="62" width="396" height="2" rx="1" fill="#eaeef2" />
+      <rect x="16" y="62" width="332" height="2" rx="1" fill="#d97706" class="pulse-bar" style="animation-delay: 1.2s" />
+    </g>
+    <g transform="translate(468, 134)">
+      <rect width="428" height="66" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" />
+      <text x="16" y="21" class="tag">04 · NLP</text>
+      <text x="16" y="39" class="item-title">NLP Research Project</text>
+      <text x="16" y="54" class="item-desc">Vietnamese domain representation & structured extraction</text>
+      <rect x="16" y="62" width="396" height="2" rx="1" fill="#eaeef2" />
+      <rect x="16" y="62" width="229" height="2" rx="1" fill="#d97706" class="pulse-bar" style="animation-delay: 1.8s" />
+    </g>
+</svg>

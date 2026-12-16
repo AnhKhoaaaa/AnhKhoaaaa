@@ -1,0 +1,158 @@
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "assets"
+ASSETS.mkdir(parents=True, exist_ok=True)
+
+ITEMS = [
+    (
+        "01 · MEC-QA",
+        "MEC System for Vietnamese Traditional Medicine QA",
+        "Multi-expert collaboration & domain-grounded reasoning",
+        0.78,
+        "0s",
+    ),
+    (
+        "02 · XAI-CF",
+        "Counterfactual Explanations in XAI",
+        "Actionable recourse experiments & faithfulness evaluation",
+        0.66,
+        "0.6s",
+    ),
+    (
+        "03 · HARNESS",
+        "Agentic Harness Engineering",
+        "Tool-use loops, eval harnesses & deterministic guardrails",
+        0.84,
+        "1.2s",
+    ),
+    (
+        "04 · NLP",
+        "NLP Research Project",
+        "Vietnamese domain representation & structured extraction",
+        0.58,
+        "1.8s",
+    ),
+]
+
+
+def render_now_svg(theme: str) -> str:
+    if theme == "dark":
+        bg = "#0d1117"
+        card_bg = "#161b22"
+        border = "#21262d"
+        inner_border = "#30363d"
+        text_primary = "#e6edf3"
+        text_secondary = "#8b949e"
+        accent = "#f59e0b"
+        track = "#21262d"
+        tag_bg = "#1c1917"
+    else:
+        bg = "#ffffff"
+        card_bg = "#f6f8fa"
+        border = "#d0d7de"
+        inner_border = "#d8dee4"
+        text_primary = "#1f2328"
+        text_secondary = "#57606a"
+        accent = "#d97706"
+        track = "#eaeef2"
+        tag_bg = "#fef3c7"
+
+    cards = []
+    positions = [(24, 56), (468, 56), (24, 134), (468, 134)]
+    card_w = 428
+    card_h = 66
+
+    for (tag, title, desc, pct, delay), (x, y) in zip(ITEMS, positions):
+        bar_w = int((card_w - 32) * pct)
+        cards.append(
+            f'''    <g transform="translate({x}, {y})">
+      <rect width="{card_w}" height="{card_h}" rx="8" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
+      <text x="16" y="21" class="tag">{tag}</text>
+      <text x="16" y="39" class="item-title">{title}</text>
+      <text x="16" y="54" class="item-desc">{desc}</text>
+      <rect x="16" y="{card_h - 4}" width="{card_w - 32}" height="2" rx="1" fill="{track}" />
+      <rect x="16" y="{card_h - 4}" width="{bar_w}" height="2" rx="1" fill="{accent}" class="pulse-bar" style="animation-delay: {delay}" />
+    </g>'''
+        )
+
+    cards_svg = "\n".join(cards)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" role="img" aria-label="Currently Building">
+  <defs>
+    <style>
+      .header-label {{
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: {text_primary};
+        letter-spacing: 1.4px;
+      }}
+      .quarter {{
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: {accent};
+        letter-spacing: 1px;
+      }}
+      .tag {{
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 700;
+        fill: {accent};
+        letter-spacing: 0.9px;
+      }}
+      .item-title {{
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        fill: {text_primary};
+      }}
+      .item-desc {{
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        fill: {text_secondary};
+      }}
+      @keyframes cursor-blink {{
+        0%, 49% {{ opacity: 1; }}
+        50%, 100% {{ opacity: 0.15; }}
+      }}
+      @keyframes bar-breathe {{
+        0%, 100% {{ opacity: 0.45; }}
+        50% {{ opacity: 0.95; }}
+      }}
+      .cursor {{
+        animation: cursor-blink 1.2s infinite;
+      }}
+      .pulse-bar {{
+        animation: bar-breathe 4.2s ease-in-out infinite;
+      }}
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="219" rx="10" fill="{bg}" stroke="{border}" stroke-width="1" />
+
+  <!-- Header -->
+  <rect x="24" y="20" width="14" height="2" rx="1" fill="{accent}" />
+  <text x="46" y="25" class="header-label">CURRENTLY BUILDING</text>
+  <rect x="190" y="15" width="7" height="12" rx="1" fill="{accent}" class="cursor" />
+  <rect x="832" y="13" width="64" height="18" rx="4" fill="{tag_bg}" stroke="{accent}" stroke-opacity="0.35" stroke-width="1" />
+  <text x="864" y="25" text-anchor="middle" class="quarter">Q4 2026</text>
+
+  <line x1="24" y1="42" x2="896" y2="42" stroke="{border}" stroke-width="1" />
+
+  <!-- 2x2 Grid -->
+{cards_svg}
+</svg>
+'''
+
+
+def main() -> None:
+    for theme in ("dark", "light"):
+        out = ASSETS / f"now-{theme}.svg"
+        out.write_text(render_now_svg(theme), encoding="utf-8")
+        print(f"Wrote {out.name} ({out.stat().st_size} bytes)")
+
+
+if __name__ == "__main__":
+    main()
