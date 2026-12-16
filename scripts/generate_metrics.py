@@ -176,7 +176,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
 
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="100%" role="img" aria-label="GitHub Telemetry">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="100%" role="img" aria-label="GitHub Telemetry and Core Stack">
   <defs>
     <style>
       .header-label {{
@@ -222,6 +222,19 @@ def render_metrics_svg(user: dict, theme: str) -> str:
         font-size: 10.5px;
         fill: {text_muted};
       }}
+      .stack-label {{
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 700;
+        fill: {accent};
+        letter-spacing: 1px;
+      }}
+      .stack-items {{
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        fill: {text_primary};
+        letter-spacing: 0.2px;
+      }}
       @keyframes grow-y {{
         from {{ transform: scaleY(0.08); opacity: 0.2; }}
         to {{ transform: scaleY(1); opacity: 1; }}
@@ -243,7 +256,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="919" height="229" rx="10" fill="{bg}" stroke="{border}" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="919" height="263" rx="10" fill="{bg}" stroke="{border}" stroke-width="1" />
 
   <!-- Header -->
   <rect x="24" y="20" width="14" height="2" rx="1" fill="{accent}" />
@@ -264,6 +277,12 @@ def render_metrics_svg(user: dict, theme: str) -> str:
   <rect x="468" y="116" width="428" height="98" rx="6" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
   <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
 {lang_svg}
+
+  <!-- Core Stack Footer Strip -->
+  <rect x="24" y="224" width="872" height="26" rx="5" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
+  <text x="36" y="241" class="stack-label">STACK</text>
+  <line x1="80" y1="231" x2="80" y2="243" stroke="{inner_border}" stroke-width="1" />
+  <text x="92" y="241" class="stack-items">Python · C++ · TypeScript · Dart · FastAPI · React · Flutter · Three.js · PostgreSQL · Supabase · Docker · Linux</text>
 </svg>
 '''
 

@@ -1,21 +1,13 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Lê Công Anh Khoa — GitHub Profile Banner" width="100%" />
 
-  <br /><br />
-
-  <a href="https://github.com/AnhKhoaaaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1100&color=F59E0B&center=true&vCenter=true&width=780&lines=Computer+Science+(AI)+%40+VNUHCM-US+(GPA+9.0%2F10);Counterfactual+XAI+%C2%B7+Multi-Expert+Medical+QA;Neural+Combinatorial+Optimization+%26+Agentic+Systems" alt="Typing SVG" />
-  </a>
-
   <br />
 
-  <a href="https://www.linkedin.com/in/anhkhoaaaa">
-    <img src="https://img.shields.io/badge/LinkedIn-anhkhoaaaa-161B22?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" />
-  </a>
-  <a href="mailto:anhkhoa2872006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anhkhoa2872006%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/VNUHCM--US-CS+(AI+Track)-161B22?style=for-the-badge" alt="VNUHCM-US" />
+  <sub>
+    Computer Science (AI) · VNUHCM–US · GPA 9.0/10 &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/anhkhoaaaa">LinkedIn ↗</a> &nbsp;·&nbsp;
+    <a href="mailto:anhkhoa2872006@gmail.com">Email ↗</a>
+  </sub>
 </div>
 
 ---
@@ -26,16 +18,8 @@ I'm a third-year **Computer Science** student specializing in **Artificial Intel
 
 Below is a collection of projects I've built across contests, challenges, and hackathons, each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
 
----
-
-### Research Focus & Highlights
-
-- **Academic Standing:** GPA **9.0/10 (3.84/4.0)** · Academic Encouragement Scholarship
-- **Research Directions:**
-  - **Counterfactual Explanations in XAI** — interpretable, actionable counterfactual methods for explaining model decisions
-  - **Multi-Expert Collaboration in Vietnamese Traditional Medicine QA** — domain-grounded multi-expert reasoning and question answering
-  - **Neural Combinatorial Optimization** — learning-based and neural-guided solvers for combinatorial optimization
-- **Honors & Leadership:** 2nd Prize *Mastering IT 2026* (HCMUTE) · 2nd Prize *Toetheline English Competition 2026* (HCMUS) · Organizing Committee, *Thach Thuc Academic Competition* (800+ participants)
+- **Research Interests:** Counterfactual Explanations in XAI · Multi-Expert Collaboration in Vietnamese Traditional Medicine QA · Neural Combinatorial Optimization
+- **Honors & Service:** 2nd Prize *Mastering IT 2026* (HCMUTE) · 2nd Prize *Toetheline English Competition 2026* (HCMUS) · Organizing Committee, *Thach Thuc* (800+ participants)
 
 ---
 
@@ -51,45 +35,42 @@ Below is a collection of projects I've built across contests, challenges, and ha
 
 ---
 
-### Featured Projects
+### Selected Work
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://field-mate-71055.web.app/?lang=en">
-        <img src="./assets/previews/fieldmate.jpg" alt="FieldMate Live Preview" width="100%" />
+        <img src="./assets/previews/fieldmate-card.png" alt="FieldMate Preview" width="100%" />
       </a>
       <br /><br />
-      <strong>FieldMate</strong> · <em>NASA Space Apps 2026</em>
+      <strong>FieldMate</strong> · <sub>NASA Space Apps 2026</sub>
       <br />
-      Climate-adaptive cropping assistant fusing NASA Earthdata (<code>POWER</code>, <code>HLS</code>, <code>OPERA</code>, <code>SMAP</code>) with Gemini AI + 6 guardrails, Flutter Web/Android &amp; Python pipeline (66 test files).
+      <sub>Climate-adaptive cropping assistant fusing NASA Earthdata (<code>POWER</code>, <code>HLS</code>, <code>OPERA</code>, <code>SMAP</code>) with Gemini + 6 guardrails, Flutter Web/Android &amp; Python pipeline.</sub>
       <br /><br />
-      <a href="https://field-mate-71055.web.app/?lang=en"><img src="https://img.shields.io/badge/Live_Demo-Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="FieldMate Demo" /></a>
-      <a href="https://github.com/AnhKhoaaaa/FieldMate"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="FieldMate Repo" /></a>
+      <sub><a href="https://field-mate-71055.web.app/?lang=en">Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/AnhKhoaaaa/FieldMate">Source ↗</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://opti-pack-ten.vercel.app">
-        <img src="./assets/previews/optipack.jpg" alt="OptiPack Live Preview" width="100%" />
+        <img src="./assets/previews/optipack-card.png" alt="OptiPack Preview" width="100%" />
       </a>
       <br /><br />
-      <strong>OptiPack</strong> · <em>3D Cartonization</em>
+      <strong>OptiPack</strong> · <sub>3D Cartonization</sub>
       <br />
-      End-to-end fulfillment packing combining CV 3D Metrology (<code>ArUco</code>, <code>solvePnP</code>), <strong>OR-Tools CP-SAT</strong> &amp; Extreme-Point solver, geometry validator, and React + Three.js 3D viewer.
+      <sub>End-to-end fulfillment packing combining CV 3D Metrology (<code>ArUco</code>, <code>solvePnP</code>), OR-Tools CP-SAT &amp; Extreme-Point solver, geometry validator, and React + Three.js 3D viewer.</sub>
       <br /><br />
-      <a href="https://opti-pack-ten.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="OptiPack Demo" /></a>
-      <a href="https://github.com/AnhKhoaaaa/OptiPack"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="OptiPack Repo" /></a>
+      <sub><a href="https://opti-pack-ten.vercel.app">Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/AnhKhoaaaa/OptiPack">Source ↗</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://imove-beta.vercel.app">
-        <img src="./assets/previews/imove.jpg" alt="IMOVE Live Preview" width="100%" />
+        <img src="./assets/previews/imove-card.png" alt="IMOVE Preview" width="100%" />
       </a>
       <br /><br />
-      <strong>IMOVE</strong> · <em>Multi-Agent Transit</em>
+      <strong>IMOVE</strong> · <sub>Multi-Agent Transit</sub>
       <br />
-      Singapore public transit planner (<code>Planning</code>, <code>Adaptation</code>, <code>Memory</code>, <code>Chat</code> agents) over OneMap, LTA DataMall &amp; OpenWeather; FastAPI, React + Leaflet &amp; Supabase (48 test files).
+      <sub>Singapore public transit planner (<code>Planning</code>, <code>Adaptation</code>, <code>Memory</code>, <code>Chat</code>) over OneMap, LTA DataMall &amp; OpenWeather; FastAPI, React + Leaflet &amp; Supabase.</sub>
       <br /><br />
-      <a href="https://imove-beta.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="IMOVE Demo" /></a>
-      <a href="https://github.com/AnhKhoaaaa/IMOVEV2"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="IMOVE Repo" /></a>
+      <sub><a href="https://imove-beta.vercel.app">Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/AnhKhoaaaa/IMOVEV2">Source ↗</a></sub>
     </td>
   </tr>
 </table>
@@ -97,40 +78,32 @@ Below is a collection of projects I've built across contests, challenges, and ha
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Piggy (MOMO_Piggy)</strong> · <em>MoMo Tech Contest 2026</em>
+      <strong>Piggy (MOMO_Piggy)</strong> · <sub>MoMo Tech Contest 2026</sub>
       <br />
-      Neuro-symbolic personal finance AI copilot with cashflow diagnostics, quantitative portfolio solver, numeric grounding validator, and double-entry ledger sandbox (<code>FastAPI</code>, <code>SQLAlchemy</code>, <code>PostgreSQL</code>, <code>Docker</code>).
+      <sub>Neuro-symbolic personal finance copilot with cashflow diagnostics, quantitative portfolio solver, numeric grounding validator, and double-entry ledger sandbox (<code>FastAPI</code>, <code>PostgreSQL</code>, <code>Docker</code>).</sub>
       <br /><br />
-      <a href="https://github.com/AnhKhoaaaa/MOMO_Piggy"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="Piggy Repo" /></a>
+      <sub><a href="https://github.com/AnhKhoaaaa/MOMO_Piggy">Source ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Griductive Solver</strong> · <em>Logic &amp; SAT Engine</em>
+      <strong>Griductive Solver</strong> · <sub>Logic &amp; SAT Engine</sub>
       <br />
-      Logic puzzle solver with CNF encoder, custom DPLL SAT solver, and React browser UI. <em>Core contributor:</em> no-guess entailment &amp; deduction agent with witness reuse and minimal supporting clues for hints.
+      <sub>Logic puzzle solver with CNF encoder, custom DPLL SAT solver, and React UI. <em>Core contributor:</em> no-guess entailment &amp; deduction agent with witness reuse and minimal supporting clues.</sub>
       <br /><br />
-      <a href="https://github.com/HoangLongNha/griductive-solver"><img src="https://img.shields.io/badge/Source-GitHub-161B22?style=flat-square&logo=github" alt="Griductive Repo" /></a>
+      <sub><a href="https://github.com/HoangLongNha/griductive-solver">Source ↗</a></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### GitHub Telemetry
+### Telemetry &amp; Stack
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img alt="GitHub Telemetry" src="./assets/metrics-dark.svg" width="100%" />
+    <img alt="GitHub Telemetry and Core Stack" src="./assets/metrics-dark.svg" width="100%" />
   </picture>
-</div>
-
----
-
-### Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,dart,fastapi,react,flutter,threejs,postgres,supabase,docker,firebase,git,githubactions,linux&perline=8" alt="Tech Stack" />
 </div>
 
 ---
@@ -147,7 +120,7 @@ Below is a collection of projects I've built across contests, challenges, and ha
 
 ---
 
-### Writing & Research Notes
+### Writing &amp; Notes
 
 <!-- BLOG-POST-LIST:START -->
 - *Research notes & technical write-ups will sync automatically once [anhkhoaaaa.github.io](https://anhkhoaaaa.github.io) is live.*

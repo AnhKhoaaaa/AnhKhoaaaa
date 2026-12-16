@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 290" width="100%" role="img" aria-label="Le Cong Anh Khoa - GitHub Profile Banner">
   <defs>
     <clipPath id="rounded-banner">
-      <rect x="0" y="0" width="1024" height="290" rx="12" ry="12" />
+      <rect x="0" y="0" width="1024" height="290" rx="10" ry="10" />
     </clipPath>
     <linearGradient id="scrim-left" x1="0%" y1="50%" x2="100%" y2="50%">
       <stop offset="0%" stop-color="#08090c" stop-opacity="0.94" />
@@ -13,11 +13,12 @@
       <stop offset="50%" stop-color="#08090c" stop-opacity="0" />
       <stop offset="100%" stop-color="#08090c" stop-opacity="0.72" />
     </linearGradient>
-    <linearGradient id="neon-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff5e3a" />
-      <stop offset="35%" stop-color="#ffb84d" />
-      <stop offset="70%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#34d399" />
+    <linearGradient id="amber-glow-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="30%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="70%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#78350f" />
     </linearGradient>
     <style>
       .eyebrow {
@@ -42,12 +43,12 @@
         letter-spacing: 0.1px;
       }
       @keyframes shimmer-bar {
-        0% { opacity: 0.65; transform: translateX(-180px); }
-        50% { opacity: 1; }
-        100% { opacity: 0.65; transform: translateX(180px); }
+        0% { opacity: 0.55; transform: translateX(-180px); }
+        50% { opacity: 0.95; }
+        100% { opacity: 0.55; transform: translateX(180px); }
       }
       .bar-shimmer {
-        animation: shimmer-bar 5.5s ease-in-out infinite alternate;
+        animation: shimmer-bar 6s ease-in-out infinite alternate;
       }
     </style>
   </defs>
@@ -68,11 +69,11 @@
     <text x="44" y="212" class="title">L&#234; C&#244;ng Anh Khoa</text>
     <text x="44" y="242" class="subtitle">AI Research &amp; Systems Engineering</text>
 
-    <!-- Animated Sliding Neon Bottom Bar -->
-    <rect x="0" y="285" width="1024" height="5" fill="url(#neon-bar)" fill-opacity="0.55" />
-    <rect x="180" y="284" width="664" height="6" fill="url(#neon-bar)" class="bar-shimmer" />
+    <!-- Warm Tungsten/Amber Animated Bottom Bar -->
+    <rect x="0" y="286" width="1024" height="4" fill="#78350f" fill-opacity="0.45" />
+    <rect x="180" y="285" width="664" height="5" fill="url(#amber-glow-bar)" class="bar-shimmer" />
   </g>
 
   <!-- Subtle Outer Frame -->
-  <rect x="0.5" y="0.5" width="1023" height="289" rx="12" ry="12" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1023" height="289" rx="10" ry="10" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
 </svg>
