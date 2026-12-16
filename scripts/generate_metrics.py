@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import urllib.request
@@ -164,8 +165,9 @@ def render_metrics_svg(user: dict, theme: str) -> str:
         fill_w = max(6, round((pct / 100.0) * track_w))
         shade = lang_shades[idx % len(lang_shades)]
         delay = f"{idx * 0.08:.2f}s"
+        safe_lname = html.escape(lname)
         lang_rows.append(
-            f'''      <text x="482" y="{ly + 8}" class="lang-name">{lname}</text>
+            f'''      <text x="482" y="{ly + 8}" class="lang-name">{safe_lname}</text>
       <rect x="590" y="{ly}" width="{track_w}" height="7" rx="3.5" fill="{bar_bg}" />
       <rect x="590" y="{ly}" width="{fill_w}" height="7" rx="3.5" fill="{shade}" class="bar-h" style="animation-delay: {delay}" />
       <text x="882" y="{ly + 8}" text-anchor="end" class="lang-pct">{pct:.1f}%</text>'''
@@ -245,7 +247,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
 
   <!-- Header -->
   <rect x="24" y="20" width="14" height="2" rx="1" fill="{accent}" />
-  <text x="46" y="25" class="header-label">GITHUB TELEMETRY · @{USERNAME}</text>
+  <text x="46" y="25" class="header-label">GITHUB TELEMETRY · @{html.escape(USERNAME)}</text>
   <text x="896" y="25" text-anchor="end" class="updated">SYNCED {updated}</text>
 
   <line x1="24" y1="40" x2="896" y2="40" stroke="{border}" stroke-width="1" />

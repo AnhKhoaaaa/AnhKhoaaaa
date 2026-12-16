@@ -66,7 +66,7 @@
       <rect width="428" height="66" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="16" y="21" class="tag">01 · MEC-QA</text>
       <text x="16" y="39" class="item-title">MEC System for Vietnamese Traditional Medicine QA</text>
-      <text x="16" y="54" class="item-desc">Multi-expert collaboration & domain-grounded reasoning</text>
+      <text x="16" y="54" class="item-desc">Multi-expert collaboration &amp; domain-grounded reasoning</text>
       <rect x="16" y="62" width="396" height="2" rx="1" fill="#21262d" />
       <rect x="16" y="62" width="308" height="2" rx="1" fill="#f59e0b" class="pulse-bar" style="animation-delay: 0s" />
     </g>
@@ -74,7 +74,7 @@
       <rect width="428" height="66" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="16" y="21" class="tag">02 · XAI-CF</text>
       <text x="16" y="39" class="item-title">Counterfactual Explanations in XAI</text>
-      <text x="16" y="54" class="item-desc">Actionable recourse experiments & faithfulness evaluation</text>
+      <text x="16" y="54" class="item-desc">Actionable recourse experiments &amp; faithfulness evaluation</text>
       <rect x="16" y="62" width="396" height="2" rx="1" fill="#21262d" />
       <rect x="16" y="62" width="261" height="2" rx="1" fill="#f59e0b" class="pulse-bar" style="animation-delay: 0.6s" />
     </g>
@@ -82,7 +82,7 @@
       <rect width="428" height="66" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="16" y="21" class="tag">03 · HARNESS</text>
       <text x="16" y="39" class="item-title">Agentic Harness Engineering</text>
-      <text x="16" y="54" class="item-desc">Tool-use loops, eval harnesses & deterministic guardrails</text>
+      <text x="16" y="54" class="item-desc">Tool-use loops, eval harnesses &amp; deterministic guardrails</text>
       <rect x="16" y="62" width="396" height="2" rx="1" fill="#21262d" />
       <rect x="16" y="62" width="332" height="2" rx="1" fill="#f59e0b" class="pulse-bar" style="animation-delay: 1.2s" />
     </g>
@@ -90,7 +90,7 @@
       <rect width="428" height="66" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
       <text x="16" y="21" class="tag">04 · NLP</text>
       <text x="16" y="39" class="item-title">NLP Research Project</text>
-      <text x="16" y="54" class="item-desc">Vietnamese domain representation & structured extraction</text>
+      <text x="16" y="54" class="item-desc">Vietnamese domain representation &amp; structured extraction</text>
       <rect x="16" y="62" width="396" height="2" rx="1" fill="#21262d" />
       <rect x="16" y="62" width="229" height="2" rx="1" fill="#f59e0b" class="pulse-bar" style="animation-delay: 1.8s" />
     </g>

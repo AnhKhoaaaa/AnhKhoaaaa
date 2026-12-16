@@ -1,3 +1,4 @@
+import html
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -65,12 +66,15 @@ def render_now_svg(theme: str) -> str:
 
     for (tag, title, desc, pct, delay), (x, y) in zip(ITEMS, positions):
         bar_w = int((card_w - 32) * pct)
+        safe_tag = html.escape(tag)
+        safe_title = html.escape(title)
+        safe_desc = html.escape(desc)
         cards.append(
             f'''    <g transform="translate({x}, {y})">
       <rect width="{card_w}" height="{card_h}" rx="8" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
-      <text x="16" y="21" class="tag">{tag}</text>
-      <text x="16" y="39" class="item-title">{title}</text>
-      <text x="16" y="54" class="item-desc">{desc}</text>
+      <text x="16" y="21" class="tag">{safe_tag}</text>
+      <text x="16" y="39" class="item-title">{safe_title}</text>
+      <text x="16" y="54" class="item-desc">{safe_desc}</text>
       <rect x="16" y="{card_h - 4}" width="{card_w - 32}" height="2" rx="1" fill="{track}" />
       <rect x="16" y="{card_h - 4}" width="{bar_w}" height="2" rx="1" fill="{accent}" class="pulse-bar" style="animation-delay: {delay}" />
     </g>'''
