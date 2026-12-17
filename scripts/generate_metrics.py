@@ -74,27 +74,27 @@ def fetch_github_stats(token: str) -> dict:
 
 def render_metrics_svg(user: dict, theme: str) -> str:
     if theme == "dark":
-        bg = "#0d1117"
-        card_bg = "#161b22"
-        border = "#21262d"
-        inner_border = "#30363d"
-        text_primary = "#e6edf3"
-        text_muted = "#8b949e"
-        accent = "#f59e0b"
-        bar_bg = "#21262d"
-        bar_mid = "#92400e"
-        bar_soft = "#451a03"
+        bg = "#0c1726"
+        card_bg = "#132338"
+        border = "#203b5b"
+        inner_border = "#235f61"
+        text_primary = "#f1f5f9"
+        text_muted = "#94a3b8"
+        accent = "#f4ac3e"
+        bar_bg = "#203b5b"
+        bar_mid = "#439f50"
+        bar_soft = "#235f61"
     else:
         bg = "#ffffff"
         card_bg = "#f6f8fa"
         border = "#d0d7de"
-        inner_border = "#d8dee4"
-        text_primary = "#1f2328"
-        text_muted = "#57606a"
-        accent = "#d97706"
-        bar_bg = "#eaeef2"
-        bar_mid = "#f59e0b"
-        bar_soft = "#fde68a"
+        inner_border = "#235f61"
+        text_primary = "#0c1726"
+        text_muted = "#475569"
+        accent = "#bf553f"
+        bar_bg = "#e2e8f0"
+        bar_mid = "#439f50"
+        bar_soft = "#235f61"
 
     repos = user["repositories"]
     repo_count = repos["totalCount"]
@@ -156,7 +156,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
     spark_svg = "\n".join(spark_bars)
 
     # Top 5 Languages (right panel: x=468..896)
-    lang_shades = [accent, "#d97706" if theme == "dark" else "#b45309", "#94a3b8", "#64748b", "#475569"]
+    lang_shades = ["#f4ac3e", "#439f50", "#bf553f", "#235f61", "#64748b"]
     lang_rows = []
     for idx, (lname, lbytes) in enumerate(top_langs):
         pct = (lbytes / total_bytes) * 100.0
@@ -282,7 +282,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
   <rect x="24" y="224" width="872" height="26" rx="5" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
   <text x="36" y="241" class="stack-label">STACK</text>
   <line x1="80" y1="231" x2="80" y2="243" stroke="{inner_border}" stroke-width="1" />
-  <text x="92" y="241" class="stack-items">Python · C++ · TypeScript · Dart · FastAPI · React · Flutter · Three.js · PostgreSQL · Supabase · Docker · Linux</text>
+  <text x="92" y="241" class="stack-items">C · C++ · Python · SQL · HTML · PyTorch · FastAPI · OR-Tools · React · Flutter · Docker · Linux</text>
 </svg>
 '''
 
