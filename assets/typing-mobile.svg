@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 62" width="360" height="62" role="img">
+  <title>Computer science at VNUHCM-US, research interests and projects</title>
+  <style>
+    text { font: 700 15px Consolas, "Liberation Mono", monospace; text-anchor: middle; fill: #a83e0b }
+    @media (prefers-color-scheme: dark) { text { fill: #f4ac3e } }
+    .second, .third { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      g { animation: show 12.9s infinite step-end }
+      .second { animation-delay: 4.3s }
+      .third { animation-delay: 8.6s }
+      .top { animation: type-top 4.3s steps(32, end) infinite }
+      .bottom { animation: type-bottom 4.3s steps(28, end) infinite }
+    }
+    @keyframes show { 0% {opacity:1} 33.333%,100% {opacity:0} }
+    @keyframes type-top {
+      0%,100% {width:0}
+      30%,93% {width:360px}
+    }
+    @keyframes type-bottom {
+      0%,30%,93%,100% {width:0}
+      60%,85% {width:360px}
+    }
+  </style>
+  <defs>
+    <clipPath id="typing">
+      <rect class="top" width="360" height="31"/>
+      <rect class="bottom" y="31" width="360" height="31"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#typing)">
+    <text x="180" y="23">CS Undergraduate (AI Track)</text>
+    <text x="180" y="45">@ VNUHCM-US (GPA 9.0/10)</text>
+  </g>
+  <g class="second" clip-path="url(#typing)">
+    <text x="180" y="23">ML · Neural Architecture</text>
+    <text x="180" y="45">AI Systems · Counterfactual XAI</text>
+  </g>
+  <g class="third" clip-path="url(#typing)">
+    <text x="180" y="23">Building from First Principles</text>
+    <text x="180" y="45">across Contests &amp; Research</text>
+  </g>
+</svg>

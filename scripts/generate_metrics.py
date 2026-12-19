@@ -72,7 +72,7 @@ def fetch_github_stats(token: str) -> dict:
     return data["data"]["user"]
 
 
-def render_metrics_svg(user: dict, theme: str) -> str:
+def render_metrics_svg(user: dict, theme: str, *, mobile: bool = False) -> str:
     if theme == "dark":
         bg = "#0c1726"
         card_bg = "#132338"
@@ -127,9 +127,11 @@ def render_metrics_svg(user: dict, theme: str) -> str:
     ]
     kpi_svg_parts = []
     for idx, (label, val) in enumerate(kpis):
-        x = 24 + idx * 218
+        row, col = divmod(idx, 2 if mobile else 4)
+        x = (16 if mobile else 24) + col * 218
+        y = (46 if mobile else 54) + row * 62
         kpi_svg_parts.append(
-            f'''    <g transform="translate({x}, 54)">
+            f'''    <g transform="translate({x}, {y})">
       <rect width="206" height="52" rx="6" fill="{card_bg}" stroke="{inner_border}" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">{label}</text>
       <text x="14" y="42" class="kpi-val">{val}</text>
@@ -160,7 +162,7 @@ def render_metrics_svg(user: dict, theme: str) -> str:
     lang_rows = []
     for idx, (lname, lbytes) in enumerate(top_langs):
         pct = (lbytes / total_bytes) * 100.0
-        ly = 138 + idx * 14
+        ly = 310 + idx * 23 if mobile else 138 + idx * 14
         track_w = 240
         fill_w = max(6, round((pct / 100.0) * track_w))
         shade = lang_shades[idx % len(lang_shades)]
@@ -175,6 +177,31 @@ def render_metrics_svg(user: dict, theme: str) -> str:
     lang_svg = "\n".join(lang_rows)
 
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    if mobile:
+        # Reuse the desktop charts at full width, one below the other.
+        return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 434" width="100%" role="img" aria-label="GitHub activity">
+  <style>
+    text {{ font: 600 15px Arial, sans-serif; fill: {text_primary}; }}
+    .kpi-label, .lang-pct {{ font-size: 14px; fill: {text_muted}; }}
+    .kpi-val {{ font-size: 23px; }}
+    .lang-name {{ font-weight: 400; }}
+  </style>
+  <rect width="456" height="434" rx="10" fill="{bg}"/>
+  <text x="16" y="28">@{html.escape(USERNAME)}</text>
+  <text x="440" y="28" text-anchor="end" class="kpi-label">SYNCED {updated}</text>
+{kpi_svg}
+  <text x="16" y="190">Last 16 weeks</text>
+  <text x="440" y="190" text-anchor="end" class="kpi-label">Peak {max_week} / week</text>
+  <g transform="translate(-24 52) scale(1.12 1)">
+{spark_svg}
+  </g>
+  <text x="16" y="290">Language distribution</text>
+  <g transform="translate(-466 0)">
+{lang_svg}
+  </g>
+</svg>
+'''
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="100%" role="img" aria-label="GitHub Telemetry and Core Stack">
   <defs>
@@ -293,9 +320,11 @@ def main() -> None:
         raise SystemExit("GITHUB_TOKEN environment variable is required")
     user = fetch_github_stats(token)
     for theme in ("dark", "light"):
-        out = ASSETS / f"metrics-{theme}.svg"
-        out.write_text(render_metrics_svg(user, theme), encoding="utf-8")
-        print(f"Wrote {out.name} ({out.stat().st_size} bytes)")
+        for mobile in (False, True):
+            prefix = "metrics-mobile" if mobile else "metrics"
+            out = ASSETS / f"{prefix}-{theme}.svg"
+            out.write_text(render_metrics_svg(user, theme, mobile=mobile), encoding="utf-8")
+            print(f"Wrote {out.name} ({out.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="73" viewBox="0 0 75 73" role="img">
+<title>OR-Tools</title>
+<style>text{fill:#2c4053}@media(prefers-color-scheme:dark){text{fill:#d4dce6}}</style>
+<g transform="translate(13.5 1)"><rect width="48" height="48" rx="11" fill="#242938"/><svg width="34" height="34" x="7" y="7" viewBox="0 0 67.73 67.73"><g
+     transform="matrix(0.97760478,0,0,0.97760478,-1.1082157,-225.74051)"
+     id="logo">
+    <path
+       id="red"
+       d="M 6.3500001,280.06665 H 61.383334 l -27.516668,14.81667 z"
+       style="fill:#db4437;fill-opacity:1;fill-rule:evenodd;stroke:#db4437;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" />
+    <path
+       id="blue"
+       style="fill:#4285f4;fill-opacity:1;fill-rule:evenodd;stroke:#4285f4;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+       d="m 61.383334,280.06665 -27.516667,-47.66027 26.589947,16.4218 z" />
+    <path
+       id="green"
+       style="fill:#0f9d58;fill-opacity:1;fill-rule:evenodd;stroke:#0f9d58;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+       d="M 6.3500003,280.06665 33.866667,232.40638 7.2767207,248.82818 Z" />
+    <path
+       id="yellow"
+       style="fill:#f4b400;fill-opacity:1;fill-rule:evenodd;stroke:#f4b400;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;"
+       d="M 6.3500001,280.06665 33.866667,232.40638 61.383334,280.06665 Z" />
+  </g>
+</svg>
+</g>
+<text x="37.5" y="65" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600">OR-Tools</text>
+</svg>

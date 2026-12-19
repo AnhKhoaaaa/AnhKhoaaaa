@@ -91,12 +91,12 @@
     <g transform="translate(24, 54)">
       <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">CONTRIBUTIONS (12M)</text>
-      <text x="14" y="42" class="kpi-val">1,108</text>
+      <text x="14" y="42" class="kpi-val">1,113</text>
     </g>
     <g transform="translate(242, 54)">
       <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">COMMITS</text>
-      <text x="14" y="42" class="kpi-val">967</text>
+      <text x="14" y="42" class="kpi-val">972</text>
     </g>
     <g transform="translate(460, 54)">
       <rect width="206" height="52" rx="6" fill="#f6f8fa" stroke="#235f61" stroke-width="1" />
@@ -128,26 +128,26 @@
       <rect x="324" y="182" width="15" height="20" rx="2" fill="#439f50" class="bar-v" style="animation-delay: 0.48s" />
       <rect x="348" y="194" width="15" height="8" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.52s" />
       <rect x="372" y="198" width="15" height="4" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.56s" />
-      <rect x="396" y="163" width="15" height="39" rx="2" fill="#bf553f" class="bar-v" style="animation-delay: 0.60s" />
+      <rect x="396" y="160" width="15" height="42" rx="2" fill="#bf553f" class="bar-v" style="animation-delay: 0.60s" />
 
   <rect x="468" y="116" width="428" height="98" rx="6" fill="#f6f8fa" stroke="#235f61" stroke-width="1" />
   <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
       <text x="482" y="146" class="lang-name">Python</text>
       <rect x="590" y="138" width="240" height="7" rx="3.5" fill="#e2e8f0" />
       <rect x="590" y="138" width="117" height="7" rx="3.5" fill="#f4ac3e" class="bar-h" style="animation-delay: 0.00s" />
-      <text x="882" y="146" text-anchor="end" class="lang-pct">48.7%</text>
+      <text x="882" y="146" text-anchor="end" class="lang-pct">48.9%</text>
       <text x="482" y="160" class="lang-name">Dart</text>
       <rect x="590" y="152" width="240" height="7" rx="3.5" fill="#e2e8f0" />
       <rect x="590" y="152" width="42" height="7" rx="3.5" fill="#439f50" class="bar-h" style="animation-delay: 0.08s" />
-      <text x="882" y="160" text-anchor="end" class="lang-pct">17.7%</text>
+      <text x="882" y="160" text-anchor="end" class="lang-pct">17.6%</text>
       <text x="482" y="174" class="lang-name">JavaScript</text>
       <rect x="590" y="166" width="240" height="7" rx="3.5" fill="#e2e8f0" />
       <rect x="590" y="166" width="36" height="7" rx="3.5" fill="#bf553f" class="bar-h" style="animation-delay: 0.16s" />
-      <text x="882" y="174" text-anchor="end" class="lang-pct">14.9%</text>
+      <text x="882" y="174" text-anchor="end" class="lang-pct">14.8%</text>
       <text x="482" y="188" class="lang-name">HTML</text>
       <rect x="590" y="180" width="240" height="7" rx="3.5" fill="#e2e8f0" />
       <rect x="590" y="180" width="10" height="7" rx="3.5" fill="#235f61" class="bar-h" style="animation-delay: 0.24s" />
-      <text x="882" y="188" text-anchor="end" class="lang-pct">4.4%</text>
+      <text x="882" y="188" text-anchor="end" class="lang-pct">4.3%</text>
       <text x="482" y="202" class="lang-name">Rust</text>
       <rect x="590" y="194" width="240" height="7" rx="3.5" fill="#e2e8f0" />
       <rect x="590" y="194" width="10" height="7" rx="3.5" fill="#64748b" class="bar-h" style="animation-delay: 0.32s" />

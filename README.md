@@ -1,17 +1,36 @@
 <img src="./assets/postcards/hue.svg" width="100%" alt="Lê Công Anh Khoa · Computer Science and AI at HCMUS. A postcard from Huế, looking across the Hương River at Trường Tiền Bridge.">
 
-### Xin chào, I’m Khoa.
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/typing-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1100&color=F4AC3E&center=true&vCenter=true&width=760&lines=CS+Undergraduate+(AI+Track)+%40+VNUHCM-US+(GPA+9.0%2F10);ML+%C2%B7+Neural+Architecture+%C2%B7+AI+Systems+%C2%B7+Counterfactual+XAI;Building+from+First+Principles+across+Contests+%26+Research">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1100&color=A83E0B&center=true&vCenter=true&width=760&lines=CS+Undergraduate+(AI+Track)+%40+VNUHCM-US+(GPA+9.0%2F10);ML+%C2%B7+Neural+Architecture+%C2%B7+AI+Systems+%C2%B7+Counterfactual+XAI;Building+from+First+Principles+across+Contests+%26+Research" alt="CS Undergraduate (AI Track) at VNUHCM-US · GPA 9.0/10 · Machine learning, neural architecture, AI systems and counterfactual XAI · Building from first principles across contests and research">
+  </picture>
+  <br>
+  <a href="https://www.linkedin.com/in/anhkhoaaaa">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-203B5B?style=flat&logo=linkedin&logoColor=F4AC3E" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/AnhKhoaaaa?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-235F61?style=flat&logo=github&logoColor=F4AC3E" alt="GitHub Repositories" />
+  </a>
+  <a href="mailto:anhkhoa2872006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-BF553F?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://custom-icon-badges.demolab.com/badge/HCMUS-CS%20(AI%20Track)-0C1726?style=flat&logo=mortar-board&logoColor=439F50" alt="HCMUS" />
+</div>
 
-I’m a third-year **Computer Science** student specializing in AI at **VNUHCM – University of Science** in Sài Gòn. I like problems with a physical test. Will the box actually close? Can you still catch that train?
+### Hi, It's Khoa
 
-I study **counterfactual explanations**. When a model suggests a change that would reverse its decision, I check whether the change is practical and whether it works.
+I'm a third-year **Computer Science** student specializing in **Artificial Intelligence** at **VNUHCM – University of Science (HCMUS)**. I enjoy picking up new ideas, tinkering on my own, and digging into the first principles behind how things actually work.
 
-[Email me](mailto:anhkhoa2872006@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/anhkhoaaaa) &nbsp; · &nbsp; [All repositories](https://github.com/AnhKhoaaaa?tab=repositories)
+Below is a collection of projects I've built across contests, challenges, and hackathons, each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
 
-### Selected projects
+Outside of coding, I help organize science camps and volunteer with the HCMUS Social Work Team and Quốc Học Huế. I’ve also helped run **Thách Thức**, an inter-university computing competition. Our FieldMate team earned **Top 12 Local Potential Team** recognition at the 2026 NASA Space Apps Challenge in Ho Chi Minh City. I also won **second prize** in both Mastering IT at HCMUTE and Toetheline at HCMUS.
+
+### Projects
 
 <p align="center">
-  <a href="https://github.com/AnhKhoaaaa/FieldMate"><img width="24%" src="./assets/postcards/fieldmate.svg" alt="01 · FieldMate repository — satellite over rice fields"></a><a href="https://github.com/AnhKhoaaaa/OptiPack"><img width="24%" src="./assets/postcards/optipack.svg" alt="02 · OptiPack repository — a parcel tied with twine"></a><a href="https://github.com/AnhKhoaaaa/IMOVEV2"><img width="24%" src="./assets/postcards/imove.svg" alt="03 · IMOVE repository — Singapore MRT"></a><a href="https://github.com/AnhKhoaaaa/MOMO_Piggy"><img width="24%" src="./assets/postcards/piggy.svg" alt="04 · Piggy repository — a piggy bank and coins"></a>
+  <a href="https://github.com/AnhKhoaaaa/FieldMate"><img width="20%" src="./assets/postcards/fieldmate.svg" alt="01 · FieldMate repository — satellite over rice fields"></a><a href="https://github.com/AnhKhoaaaa/OptiPack"><img width="20%" src="./assets/postcards/optipack.svg" alt="02 · OptiPack repository — a parcel tied with twine"></a><a href="https://github.com/AnhKhoaaaa/IMOVEV2"><img width="20%" src="./assets/postcards/imove.svg" alt="03 · IMOVE repository — Singapore MRT"></a><a href="https://github.com/AnhKhoaaaa/MOMO_Piggy"><img width="20%" src="./assets/postcards/piggy.svg" alt="04 · Piggy repository — a piggy bank and coins"></a><a href="https://github.com/HoangLongNha/griductive-solver"><img width="20%" src="./assets/postcards/griductive.svg" alt="05 · Griductive Solver repository — a magnifying glass over a logic puzzle"></a>
 </p>
 
 **[FieldMate](https://github.com/AnhKhoaaaa/FieldMate)** · [Replay a year in Trà Cú](https://field-mate-71055.web.app/?lang=en)<br>
@@ -26,32 +45,65 @@ I led a team of four and wrote the routing logic. When rain threatens a stop, th
 **[Piggy](https://github.com/AnhKhoaaaa/MOMO_Piggy)** · MoMo Tech Contest<br>
 Describe a savings goal in Vietnamese. Piggy works out a monthly plan and checks the numbers in its reply against the solver’s calculations.
 
-<details>
-<summary><strong>Research, tools and open source</strong></summary>
+**[Griductive Solver](https://github.com/HoangLongNha/griductive-solver)** · Core contributor<br>
+I worked on the deduction loop that solves logic puzzles without guessing. Each hint shows which clues force the next move.
 
-I’m experimenting with neural combinatorial optimization and a system where several models work together to answer questions about Vietnamese traditional medicine.
+### Tech Stack
 
-For **[Griductive Solver](https://github.com/HoangLongNha/griductive-solver)**, I worked on the deduction loop that finds moves you can prove and shows which clues justify each hint.
+#### Languages & markup
 
-I mostly write **Python**, **C++** and **SQL**. I use PyTorch for experiments, OpenCV and OR-Tools for measurement and optimization, and FastAPI with PostgreSQL for services.
+<p>
+  <img src="./assets/stack/c.svg" alt="C" width="75">
+  <img src="./assets/stack/cpp.svg" alt="C++" width="75">
+  <img src="./assets/stack/py.svg" alt="Python" width="75">
+  <img src="./assets/stack/sql.svg" alt="SQL" width="75">
+  <img src="./assets/stack/html.svg" alt="HTML" width="75">
+  <img src="./assets/stack/js.svg" alt="JavaScript" width="75">
+  <img src="./assets/stack/ts.svg" alt="TypeScript" width="75">
+  <img src="./assets/stack/dart.svg" alt="Dart" width="75">
+</p>
 
-</details>
+#### Machine learning & optimization
 
-<details>
-<summary><strong>Campus life and awards</strong></summary>
+<p>
+  <img src="./assets/stack/pytorch.svg" alt="PyTorch" width="75">
+  <img src="./assets/stack/sklearn.svg" alt="scikit-learn" width="75">
+  <img src="./assets/stack/opencv.svg" alt="OpenCV" width="75">
+  <img src="./assets/stack/ortools.svg" alt="OR-Tools" width="75">
+  <img src="./assets/stack/langgraph.svg" alt="LangGraph" width="75">
+</p>
 
-I help organize science camps and volunteer with the HCMUS Social Work Team and Quốc Học Huế. I’ve also worked on **Thách Thức**, an inter-university computing competition in Sài Gòn.
+#### Applications & infrastructure
 
-- **Top 12 Local Potential Team** with FieldMate at NASA Space Apps Challenge, Ho Chi Minh City (2026)
-- **Second prize** in Mastering IT at HCMUTE and Toetheline at HCMUS
-- **9.0/10 GPA** and an academic encouragement scholarship at HCMUS
+<p>
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" width="75">
+  <img src="./assets/stack/react.svg" alt="React" width="75">
+  <img src="./assets/stack/flutter.svg" alt="Flutter" width="75">
+  <img src="./assets/stack/threejs.svg" alt="Three.js" width="75">
+  <img src="./assets/stack/postgres.svg" alt="PostgreSQL" width="75">
+  <img src="./assets/stack/supabase.svg" alt="Supabase" width="75">
+  <img src="./assets/stack/firebase.svg" alt="Firebase" width="75">
+  <img src="./assets/stack/docker.svg" alt="Docker" width="75">
+</p>
 
-</details>
+### Research
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+**Counterfactual explanations**<br>
+When a model suggests a change that would reverse its decision, I test whether someone could make that change and whether it actually works.
+
+**Vietnamese traditional medicine QA**<br>
+I’m experimenting with how several specialist models can combine their answers to questions about traditional medicine in Vietnamese.
+
+**Neural combinatorial optimization**<br>
+I’m exploring how neural networks can guide the search for solutions that satisfy a set of constraints.
+
+**Other interests** · Neural architectures, AI systems, agent evaluation, data structures and algorithms.
+
+### GitHub Activity
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/metrics-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/metrics-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
   <img src="./assets/metrics-light.svg" width="100%" alt="GitHub contribution statistics and most-used languages">
 </picture>
@@ -59,8 +111,6 @@ I help organize science camps and volunteer with the HCMUS Social Work Team and 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnhKhoaaaa/AnhKhoaaaa/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/AnhKhoaaaa/AnhKhoaaaa/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution calendar">
 </picture>
-
-</details>
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
