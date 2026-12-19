@@ -91,12 +91,12 @@
     <g transform="translate(24, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">CONTRIBUTIONS (12M)</text>
-      <text x="14" y="42" class="kpi-val">1,113</text>
+      <text x="14" y="42" class="kpi-val">1,116</text>
     </g>
     <g transform="translate(242, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">COMMITS</text>
-      <text x="14" y="42" class="kpi-val">972</text>
+      <text x="14" y="42" class="kpi-val">975</text>
     </g>
     <g transform="translate(460, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
@@ -128,7 +128,7 @@
       <rect x="324" y="182" width="15" height="20" rx="2" fill="#439f50" class="bar-v" style="animation-delay: 0.48s" />
       <rect x="348" y="194" width="15" height="8" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.52s" />
       <rect x="372" y="198" width="15" height="4" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.56s" />
-      <rect x="396" y="160" width="15" height="42" rx="2" fill="#f4ac3e" class="bar-v" style="animation-delay: 0.60s" />
+      <rect x="396" y="159" width="15" height="43" rx="2" fill="#f4ac3e" class="bar-v" style="animation-delay: 0.60s" />
 
   <rect x="468" y="116" width="428" height="98" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
   <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
