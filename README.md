@@ -25,7 +25,13 @@ I'm a third-year **Computer Science** student specializing in **Artificial Intel
 
 Below is a collection of projects I've built across contests, challenges, and hackathons, each one started as an interesting idea that I put real time into finishing. Feel free to look around. I'm still figuring things out in the Computer Science community, always eager to learn, and open to interesting opportunities and collaborations.
 
-Outside of coding, I help organize science camps and volunteer with the HCMUS Social Work Team and Quốc Học Huế. I’ve also helped run **Thách Thức**, an inter-university computing competition. Our FieldMate team earned **Top 12 Local Potential Team** recognition at the 2026 NASA Space Apps Challenge in Ho Chi Minh City. I also won **second prize** in both Mastering IT at HCMUTE and Toetheline at HCMUS.
+**Selected achievements**
+
+- **Top 12 Local Potential Team** with FieldMate at the 2026 NASA Space Apps Challenge in Ho Chi Minh City.
+- **Second prize** in both Mastering IT at HCMUTE and the Toetheline English Competition at HCMUS.
+- **Academic Encouragement Scholarship** at HCMUS for the first semester of the 2024–2025 academic year.
+
+Outside of coding, I love volunteering with the HCMUS Social Work Team and going back to my high school, Quốc Học Huế, to organize summer science camps. I also enjoy academic competitions, whether I’m competing or helping run events like **Thách Thức**.
 
 ### Projects
 
@@ -89,13 +95,13 @@ I worked on the deduction loop that solves logic puzzles without guessing. Each 
 ### Research
 
 **Counterfactual explanations**<br>
-When a model suggests a change that would reverse its decision, I test whether someone could make that change and whether it actually works.
+I’m part of a research group studying explainable AI (XAI). I want to understand how AI models work internally so I can help people interpret their predictions and use them more effectively. I’m especially interested in counterfactual explanations, which ask what would need to change for a model to give a different answer.
 
 **Vietnamese traditional medicine QA**<br>
-I’m experimenting with how several specialist models can combine their answers to questions about traditional medicine in Vietnamese.
+I’m researching how to build a question-answering system for Vietnamese traditional medicine using **Multi-Expert Collaboration (MEC)**. I’m exploring how to combine answers from models with different areas of expertise to improve the accuracy of the final response.
 
 **Neural combinatorial optimization**<br>
-I’m exploring how neural networks can guide the search for solutions that satisfy a set of constraints.
+I’m part of a research group studying neural combinatorial optimization. We’re exploring how neural networks can guide the search for solutions that satisfy a set of constraints.
 
 **Other interests** · Neural architectures, AI systems, agent evaluation, data structures and algorithms.
 
