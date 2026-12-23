@@ -83,7 +83,7 @@
   <!-- Header -->
   <rect x="24" y="20" width="14" height="2" rx="1" fill="#f4ac3e" />
   <text x="46" y="25" class="header-label">GITHUB TELEMETRY · @AnhKhoaaaa</text>
-  <text x="896" y="25" text-anchor="end" class="updated">SYNCED 2026-12-22</text>
+  <text x="896" y="25" text-anchor="end" class="updated">SYNCED 2026-12-23</text>
 
   <line x1="24" y1="40" x2="896" y2="40" stroke="#203b5b" stroke-width="1" />
 
@@ -91,12 +91,12 @@
     <g transform="translate(24, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">CONTRIBUTIONS (12M)</text>
-      <text x="14" y="42" class="kpi-val">1,112</text>
+      <text x="14" y="42" class="kpi-val">1,119</text>
     </g>
     <g transform="translate(242, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
       <text x="14" y="20" class="kpi-label">COMMITS</text>
-      <text x="14" y="42" class="kpi-val">971</text>
+      <text x="14" y="42" class="kpi-val">978</text>
     </g>
     <g transform="translate(460, 54)">
       <rect width="206" height="52" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
@@ -128,7 +128,7 @@
       <rect x="324" y="194" width="15" height="8" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.48s" />
       <rect x="348" y="198" width="15" height="4" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.52s" />
       <rect x="372" y="159" width="15" height="43" rx="2" fill="#f4ac3e" class="bar-v" style="animation-delay: 0.56s" />
-      <rect x="396" y="199" width="15" height="3" rx="2" fill="#203b5b" class="bar-v" style="animation-delay: 0.60s" />
+      <rect x="396" y="198" width="15" height="4" rx="2" fill="#235f61" class="bar-v" style="animation-delay: 0.60s" />
 
   <rect x="468" y="116" width="428" height="98" rx="6" fill="#132338" stroke="#235f61" stroke-width="1" />
   <text x="482" y="133" class="sub-head">LANGUAGE DISTRIBUTION</text>
