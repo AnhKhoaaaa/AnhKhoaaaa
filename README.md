@@ -16,7 +16,9 @@
   <a href="mailto:anhkhoa2872006@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-BF553F?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://custom-icon-badges.demolab.com/badge/HCMUS-CS%20(AI%20Track)-0C1726?style=flat&logo=mortar-board&logoColor=439F50" alt="HCMUS" />
+  <a href="https://koas-portfolio.vercel.app">
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-Visit%20%E2%86%97-F4AC3E?style=flat&labelColor=0C1726&logo=globe&logoColor=F4AC3E" alt="Portfolio" />
+  </a>
 </div>
 
 ### Hi, It's Khoa
